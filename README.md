@@ -1,97 +1,79 @@
 # ✈️ TripSplit — Travel Together, Split Smarter
 
-\<p align="center">   \<strong>Plan the journey. Share the expenses. Forget the calculations.\</strong> \</p>
+**Plan the journey. Share the expenses. Forget the calculations.**
 
-\<p align="center">   A collaborative travel planning and expense management platform designed to make group trips simpler, fairer, and hassle-free. \</p>
+A collaborative travel planning and expense management platform designed to make group trips simpler, fairer, and hassle-free.
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Next.js-16-black?logo=nextdotjs](https://img.shields.io/badge/Next.js-16-black?logo=nextdotjs)" />
-&#x20; \<img src="[https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black](https://img.shields.io/badge/React-19-61DAFB?logo=react\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/AI-Gemini-8E75B2?logo=googlegemini&logoColor=white](https://img.shields.io/badge/AI-Gemini-8E75B2?logo=googlegemini\&logoColor=white)" />
-\</p>
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen)](https://roammatees.netlify.app/)
+![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=nextdotjs)
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Gemini AI](https://img.shields.io/badge/AI-Gemini-8E75B2?logo=googlegemini&logoColor=white)
 
-\<p align="center">
-&#x20; \*\*Built for GDG IIT Patna × Hack2Skill Hackathon\*\*
-\</p>
-
----
-
-## 🌍 About TripSplit
-
-Managing shared expenses during group trips can get complicated. Different people pay for different things, friends join or leave midway, and calculating who owes whom becomes a headache.
-
-**TripSplit solves this with a centralized platform for collaborative trip planning, smart expense splitting, and simplified debt settlement.**
+**Built for GDG IIT Patna × Hack2Skill Hackathon**
 
 ## 🚀 Live Demo
 
-<p align="center">
-  **🌐 Experience TripSplit Live**
-</p>
-
-<p align="center">
-  [**Visit TripSplit →**]((https://roammatees.netlify.app/))
-  [**Visit TripSplit →**]()
-</p>
+**[🌐 Visit TripSplit →](https://roammatees.netlify.app/)**
 
 Explore the platform, create trips, manage shared expenses, and experience smarter group travel management.
 
-## ✨ Key Features
+## 🌍 About TripSplit
+
+TripSplit helps groups plan trips, track shared expenses, and calculate who owes whom. It simplifies expense management so everyone can focus on enjoying the journey.
 
 ## ✨ Key Features
 
-- 🗺️ **Trip Planning:** Create trips, plan multi-stop routes, and invite friends using unique join codes.
-- 💰 **Smart Expense Splitting:** Split expenses equally, by percentage, exact amounts, or shares.
-- ⚖️ **Fair Expense Allocation:** Automatically handles late joiners and early leavers.
-- 🔄 **Minimum Debt Settlement:** Minimizes the number of transactions required to settle group debts.
-- 🤖 **AI Travel Assistant:** Gemini-powered travel stop suggestions.
-- 📊 **Budget Tracking:** Monitor spending, forecast expenses, and view financial analytics.
-- 📱 **UPI Integration:** Generate payment QR codes and share settlement details.
-- 🌙 **Additional Features:** Authentication, real-time collaboration, activity feeds, dark mode, and Trip Wrapped summaries.
+- **Trip Planning:** Create trips and manage members.
+- **Smart Expense Splitting:** Divide expenses fairly among participants.
+- **Flexible Expense Allocation:** Handle members joining late or leaving early.
+- **Minimum Debt Settlement:** Reduce the number of transactions required to settle balances.
+- **AI Travel Assistant:** Get AI-powered travel recommendations using Gemini.
+- **Budget Tracking:** Monitor expenses and trip budgets.
+- **UPI Integration:** Make settling expenses easier.
+- **Collaboration:** Keep trip members updated with shared activity information.
 
 ## 🧠 Technical Highlights
 
-TripSplit uses deterministic algorithms for financial accuracy.
-
-- **Largest Remainder Method:** Ensures fair distribution of expenses without floating-point errors.
-- **Bitmask Dynamic Programming:** Finds optimized debt settlements by identifying zero-sum groups.
-- **Expense Eligibility:** Ensures members only pay for expenses during their participation period.
-- **Concurrency Control:** Uses atomic transactions and version-based updates to maintain data consistency.
+- Fair expense distribution using the **Largest Remainder Method**.
+- Debt simplification to minimize settlement transactions.
+- Expense eligibility based on trip participation.
+- TypeScript-based financial calculations for consistent results.
 
 ## 🛠️ Tech Stack
 
-| Technology              | Purpose               |
-| ----------------------- | --------------------- |
-| Next.js 16, React 19    | Frontend & backend    |
-| TypeScript              | Application logic     |
-| Tailwind CSS            | Styling               |
-| SQLite / Supabase       | Database              |
-| Gemini API              | AI travel suggestions |
-| Leaflet & OpenStreetMap | Route planning        |
-| Recharts                | Financial analytics   |
-| Vitest                  | Unit testing          |
+| Technology | Purpose |
+|---|---|
+| Next.js & React | Frontend and application framework |
+| TypeScript | Application logic |
+| Tailwind CSS | Styling |
+| SQLite / Supabase | Data storage |
+| Gemini API | AI travel assistance |
+| Leaflet & OpenStreetMap | Maps |
+| Recharts | Data visualization |
+| Vitest | Testing |
 
 ## 🏗️ Architecture
 
 ```text
-       Next.js Frontend
-              |
-       API Route Handlers
-              |
-       Validation (Zod)
-              |
-       -----------------
-       |               |
-  Finance Engine   Database
-       |           SQLite /
-  Split Logic      Supabase
-  Balance Logic
-  Settlement
-       |
-  Final Balances
+             TripSplit
+                 |
+       Next.js Application
+                 |
+      ---------------------
+      |         |         |
+   Trips     Expenses    AI
+      |         |         |
+      ---------------------
+                 |
+       Database & Services
+                 |
+       Expense Calculations
+                 |
+        Debt Settlement
 ```
 
-## 🚀 Getting Started
+## ⚙️ Getting Started
 
 **1. Clone the repository**
 
@@ -108,15 +90,13 @@ npm install
 
 **3. Configure environment variables**
 
-Create a `.env.local` file using `.env.example` as a reference.
+Create a `.env.local` file in the project root and add the environment variables required by your configuration.
 
 ```env
-NEXT_PUBLIC_SUPABASE_URL=
-NEXT_PUBLIC_SUPABASE_ANON_KEY=
-SUPABASE_SERVICE_ROLE_KEY=
-GEMINI_API_KEY=
-NEXT_PUBLIC_APP_URL=
+GEMINI_API_KEY=your_gemini_api_key
 ```
+
+Add your database credentials as required by your setup.
 
 **4. Start the development server**
 
@@ -124,34 +104,14 @@ NEXT_PUBLIC_APP_URL=
 npm run dev
 ```
 
-Visit `http://localhost:3000`.
-
-To run tests:
-
-```bash
-npm test
-```
-
-## 🎮 Try the Demo
-
-Explore the pre-filled **Rajasthan Trip** demo featuring a six-day journey:
-
-Delhi → Jaipur → Ajmer → Pushkar → Udaipur.
-
-Switch between different demo users to explore expense splitting, member eligibility, balances, and settlements.
-
-## 🤖 AI & Financial Accuracy
-
-Gemini is used for travel recommendations, not financial calculations. All expense splitting, balance calculations, and debt settlements are handled by deterministic TypeScript algorithms.
-
----
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ## 🎯 Our Goal
 
-To make group travel more transparent and stress-free by combining collaborative planning, intelligent expense management, and algorithmic fairness.
+To make group travel easier by combining smart expense management, fair calculations, and AI-powered assistance in one platform.
 
-**Built with ❤️ for GDG IIT Patna × Hack2Skill Hackathon.**
+---
 
-⭐ If you like the project, consider giving the repository a star!
+**Made with ❤️ by Team TripSplit**
 
-[View GitHub Repository](https://github.com/Priyanshu-Shr/Travel-Split)
+[Live Website](https://roammatees.netlify.app/) · [GitHub Repository](https://github.com/Priyanshu-Shr/Travel-Split)
