@@ -112,6 +112,5 @@ To make group travel easier by combining smart expense management, fair calculat
 
 ---
 
-**Made with ❤️ by Team TripSplit**
 
 [Live Website](https://roammatees.netlify.app/) · [GitHub Repository](https://github.com/Priyanshu-Shr/Travel-Split)
